@@ -1,0 +1,183 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+  background: #f7f9fc;
+  background-color: #f4f4f4;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+}
+
+a {
+  color: #00274c;
+}
+
+a:focus-visible {
+  outline: 3px solid #ffcb05;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  z-index: 1000;
+  left: 0;
+  background-color: #ffcb05;
+  padding: 1rem 1.5rem;
+  display: block;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+header {
+  background-color: white;
+    padding: 1rem;
+    display: grid;
+    gap : 1rem;
+}
+
+nav ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem;
+  background-color: #00274c;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: 550;
+}
+
+nav a:hover,
+nav a:focus {
+background: #ffcb05;
+color: black;
+}
+
+nav a.active {
+  background-color: #ffcb05;
+  color: #00274c;
+  border: 2px solid #00274c;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 2rem;
+}
+
+section {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+ul, ol {
+padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  color: #00274c;
+}
+
+h2 {
+  font-size: 1.25rem;
+  border-left: 4px solid #ffcb05;
+  padding-left: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+h1, h2{
+  margin-bottom: 0.5rem;
+}
+
+p{
+  margin-bottom: 1rem;
+}
+
+footer {
+  background: #00274c;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #ffcb05;
+}
+
+iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none;
+    transition: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+
+  header {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+  nav ul {
+    grid-template-columns: repeat(4, auto);
+    justify-content: end;
+  }
+
+  section {
+    padding: 2rem;
+  }
+
+  section {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+}
+
+}
+/* <!-- Content taken & modified from ChatGPT with the prompt, "Provide me with design ideas that would polish and modern the site"*/
